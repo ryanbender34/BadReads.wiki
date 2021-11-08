@@ -1,5 +1,5 @@
 # Welcome to the BadReads wiki!
-[Some description]
+This project is based on [GoodReads](https://www.goodreads.com/).
 
 ## [Feature List](https://github.com/isaacsungpak/BadReads/wiki/Feature-List)
 [Features]
