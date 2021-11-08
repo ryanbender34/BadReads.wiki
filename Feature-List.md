@@ -5,23 +5,18 @@
 * User's bookshelves cannot be viewed without logging in
 * Logged-in users can add/edit/remove their bookshelves
 
-## 2. Reviews/Ratings
-* Logged-in users can rate books with stars (1-5)
+## 2. Reviews
 * Logged-in users can leave a written review of a book on the book's page
-* Logged-in users can view and 'like' other users' reviews
+* Logged-in users can view other users' reviews
 * Users can view ratings without being signed in
 
-## 3. Search
-* Users can search by genre, author, title, ISBN
-* Search will return a list of relevant books, based on query
+## 3. Ratings
+* Logged-in users can rate books with stars (1-5)
 
 ## 4. Books
 * Users can add books that do not currently exist in the database (?)
 * Each book has a cover image, summary, genre(s), author(s), title, ISBN, rating(s)/review(s)
 * Each book page will provide recommendations based on similarities/genre (?)
-
-## 5. Authors
-* Each author will have their own page, including: a photo, a bio, and books that they've written (?)
 
 ## 6. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out
@@ -39,3 +34,7 @@
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
+
+## Bonus:
+* Each author will have their own page, including: a photo, a bio, and books that they've written (?)
+* Users can search by genre, author, title, ISBN
