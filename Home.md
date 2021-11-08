@@ -1,7 +1,7 @@
 # Welcome to the BadReads wiki!
 [Some description]
 
-## Feature List
+## [Feature List](https://github.com/isaacsungpak/BadReads/wiki/Feature-List)
 [Features]
 
 ## User Stories and Acceptance Criteria
