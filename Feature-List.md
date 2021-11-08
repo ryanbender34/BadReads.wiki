@@ -1,10 +1,3 @@
-## 1. Books
-* Users can add books
-* Users can like existing books
-* Users can visit book page and leave a review/rating
-* Users can add books to bookshelves/reading lists or remove added books
-* Users can add/edit/remove bookshelves
-
 ## 1. Bookshelves
 * Logged-in users can add books to their bookshelves
 * Logged-in users can remove books from their bookshelves
