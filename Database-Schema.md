@@ -1,1 +1,1 @@
-[Database Schema]
+[Database Schema][Database Diagram](https://dbdiagram.io/d/6189bf3802cf5d186b4c3fcf)
