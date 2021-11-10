@@ -11,10 +11,10 @@ As a User, I want to create an account so I can use the website.
 
 
 
-***Login Functionality***
-**User Story**
+# ***Login Functionality***
+## **User Story**
 As a User, I want to login with my previously created account so I can use the website. 
-**Acceptance Criteria**
+### **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Log In (only when not already logged in)
 - [ ] When clicking the link/button the user is redirected to a login form. 
 - [ ] After filling out the form with username and password and clicking a Login button the user is logged in.  
