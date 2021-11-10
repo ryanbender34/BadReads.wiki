@@ -71,3 +71,44 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
 ### **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
+
+
+
+# ***Add a BookShelf Functionality***
+## **User Story**
+As a User, I want to create a bookshelf so I can save books. 
+### **Acceptance Criteria**
+- [ ] A button is available to create a custom bookshelf for the user
+- [ ] The new bookshelf is saved to my profile
+- [ ] Able to add books to my new bookshelf
+- [ ] Able to sort books (if any) on the bookshelf by title, author, rating, date added
+- [ ] Able to delete books from my bookshelf
+- [ ] Button to view book's page
+- [ ] Button to delete bookshelf
+
+
+
+# ***View Book Profile Page Functionality***
+## **User Story**
+As a User, I want to see and add information about a book. 
+### **Acceptance Criteria**
+- [ ] Visit a page with information specific towards a book
+- [ ] Able to add a rating (if logged in) or view ratings
+- [ ] Able to add a review (if logged in) or view reviews
+- [ ] Able to add the book to my bookshelf from the book page
+- [ ] Able to go to author's page from book (optional)
+- [ ] Able to see other book suggestions (by genre)
+
+
+
+# ***View Book Profile Page Functionality***
+## **User Story**
+As a User, I want to see and add information about a book. 
+### **Acceptance Criteria**
+- [ ] Visit a page with information specific towards a book
+- [ ] Able to add a rating (if logged in) or view ratings
+- [ ] Able to add a review (if logged in) or view reviews
+- [ ] Able to add the book to my bookshelf from the book page
+- [ ] Able to go to author's page from book (optional)
+- [ ] Able to see other book suggestions (by genre)
+
