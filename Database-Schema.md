@@ -26,6 +26,7 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | author      | string    | not null              |
+| summary     | text      | not null              |
 | genre_id    | integer   | not null, foreign key |
 | cover_photo | string    | not null              |
 | created_at  | datetime  | not null              |
