@@ -103,12 +103,19 @@ As a User, I want to see and add information about a book.
 
 # ***View Book Profile Page Functionality***
 ## **User Story**
-As a User, I want to see and add information about a book. 
+As a User, I want to add information about a book. 
 ### **Acceptance Criteria**
-- [ ] Visit a page with information specific towards a book
 - [ ] Able to add a rating (if logged in) or view ratings
 - [ ] Able to add a review (if logged in) or view reviews
 - [ ] Able to add the book to my bookshelf from the book page
+
+
+
+# ***View Book Profile Page Functionality***
+## **User Story**
+As a User, I want to see information about a book. 
+### **Acceptance Criteria**
+- [ ] Visit a page with information specific towards a book
 - [ ] Able to go to author's page from book (optional)
 - [ ] Able to see other book suggestions (by genre)
 
@@ -123,3 +130,11 @@ As a User, I want to leave a review for a book.
 - [ ] Able to leave a rating for the book
 - [ ] Button to submit review
 - [ ] Able to see information about the book above review text box (author, cover, title)
+
+
+
+# ***Leave a Review/Rating Page Functionality***
+## **User Story**
+As a User, I want to see reviews for a book. 
+### **Acceptance Criteria**
+- [ ] When viewing a book page the reviews relevant to the book are listed
