@@ -10,10 +10,8 @@ A logged in user may delete one of their own book reviews, removing it from the 
 
 * `DELETE /api/reviews/:id`
 
-## FauxLikes
-A logged in user can FauxLike or FauxUnlike a FauxTweet or FauxComment with visible confirmation without causing a refresh/redirect.
+## Ratings
+A logged in user can leave/edit a rating for a book with visible confirmation without causing a refresh/redirect.
 
-POST /api/fauxtweets/:id/likes
-POST /api/fauxcomments/:id/likes
-DELETE /api/fauxtweets/:id/likes
-DELETE /api/fauxcomments/:id/likes
+* POST /api/books/:id/ratings
+* PUT /api/ratings/:id
