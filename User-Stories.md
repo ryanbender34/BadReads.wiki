@@ -112,3 +112,14 @@ As a User, I want to see and add information about a book.
 - [ ] Able to go to author's page from book (optional)
 - [ ] Able to see other book suggestions (by genre)
 
+
+
+# ***Leave a Review/Rating Page Functionality***
+## **User Story**
+As a User, I want to leave a review for a book. 
+### **Acceptance Criteria**
+- [ ] When viewing a book there is a button to add a review for the book (redirects to add review page)
+- [ ] Able to leave a long review about the book
+- [ ] Able to leave a rating for the book
+- [ ] Button to submit review
+- [ ] Able to see information about the book above review text box (author, cover, title)
