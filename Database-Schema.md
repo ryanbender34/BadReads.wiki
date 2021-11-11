@@ -38,7 +38,7 @@
 
 * `user_id` references `users` table
 
-## booksOnBookshelves
+## books_on_bookshelves
 | column       | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
