@@ -18,7 +18,7 @@
 | id     | integer   | not null, primary key |
 | name   | string    | not null, unique      |
 
-## Books
+## books
 | column      | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
