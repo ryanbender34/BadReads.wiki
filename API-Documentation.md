@@ -13,5 +13,5 @@ A logged in user may delete one of their own book reviews, removing it from the 
 ## Ratings
 A logged in user can leave/edit a rating for a book with visible confirmation without causing a refresh/redirect.
 
-* POST /api/books/:id/ratings
-* PUT /api/ratings/:id
+* `POST /api/books/:id/ratings`
+* `PUT /api/ratings/:id`
