@@ -37,7 +37,7 @@
 | column     | data type | details               |
 |------------|-----------|-----------------------|
 | id         | integer   | not null, primary key |
-| name       | varchar   | not null, unique      |
+| name       | string    | not null, unique      |
 | user_id    | integer   | not null, foreign key |
 | created_at | datetime  | not null              |
 | updated_at | datetime  | not null              |
