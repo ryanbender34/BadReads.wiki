@@ -14,9 +14,8 @@
 * Logged-in users can rate books with stars (1-5)
 
 ## 4. Books
-* Users can add books that do not currently exist in the database (?)
 * Each book has a cover image, summary, genre(s), author(s), title, ISBN, rating(s)/review(s)
-* Each book page will provide recommendations based on similarities/genre (?)
+* Each book page will provide recommendations based on similarities/genre
 
 ## 6. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out
@@ -36,5 +35,5 @@
 * Code snippets to highlight the best code
 
 ## Bonus:
-* Each author will have their own page, including: a photo, a bio, and books that they've written (?)
+* Each author will have their own page, including: a photo, a bio, and books that they've written
 * Users can search by genre, author, title, ISBN
