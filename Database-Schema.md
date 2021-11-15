@@ -20,18 +20,27 @@
 | created_at      | datetime  | not null     |
 | updated_at      | datetime  | not null     |
 
+## authors
+| column    | data type | details               |
+|-----------|-----------|-----------------------|
+| id        | integer   | not null, primary key |
+| name      | varchar   | not null              |
+| biography | text      | not null              |
+| photo     | varchar   |                       |
+
 ## books
 | column      | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
-| author      | string    | not null              |
+| author_id   | integer   | not null, foreign key |
 | summary     | text      | not null              |
 | genre_id    | integer   | not null, foreign key |
 | cover_photo | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+* `author_id` references `authors` table
 * `genre_id` references `genres` table
 
 ## bookshelves
