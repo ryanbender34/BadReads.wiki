@@ -15,11 +15,15 @@ BadReads allows users to:
 
 ## Overall Structure
 ### Back End
-The back end was built with [Express](https://expressjs.com/), and it utilizes a postgreSQl database.
+The back end was built with [Express](https://expressjs.com/), and it utilizes a postgreSQL database.
 
 ### Front End
 The front end was built with vanilla JS.
 
-### Libraries
+### Technologies
 Bad Reads uses:
+* JavaScript
+* [Express](https://expressjs.com/)
 * [bcryptjs](https://www.npmjs.com/package/bcryptjs) for authentication
+* [PUG](https://pugjs.org/api/express.html)
+* CSS
