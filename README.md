@@ -21,7 +21,7 @@ The back end was built with [Express](https://expressjs.com/), and it utilizes a
 The front end was built with vanilla JS.
 
 ### Technologies
-Bad Reads uses:
+BadReads uses:
 * JavaScript
 * [Express](https://expressjs.com/)
 * [bcryptjs](https://www.npmjs.com/package/bcryptjs) for authentication
