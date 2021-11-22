@@ -1,5 +1,5 @@
 # Welcome to the BadReads wiki!
-This project is inspired by Amazon's [GoodReads](https://www.goodreads.com/).
+This project is inspired by Amazon's [Goodreads](https://www.goodreads.com/).
 
 ## [Feature List](https://github.com/isaacsungpak/BadReads/wiki/Feature-List)
 [Features]
