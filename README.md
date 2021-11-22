@@ -27,3 +27,10 @@ BadReads uses:
 * [bcryptjs](https://www.npmjs.com/package/bcryptjs) for authentication
 * [PUG](https://pugjs.org/api/express.html)
 * CSS
+
+
+## Contributors
+* [Dylan Welzel](https://github.com/DylanWelzel)
+* [Joaquin Guitart](https://github.com/jaguitart)
+* [Ryan Bender](https://github.com/ryanbender34)
+* [Isaac Pak](https://github.com/isaacsungpak)
