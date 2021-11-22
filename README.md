@@ -14,5 +14,12 @@ BadReads allows users to:
 * add/edit/delete reviews on books
 
 ## Overall Structure
+### Back End
+The back end was built with [Express](https://expressjs.com/), and it utilizes a postgreSQl database.
 
+### Front End
+The front end was built with vanilla JS.
 
+### Libraries
+Bad Reads uses:
+* [bcryptjs](https://www.npmjs.com/package/bcryptjs) for authentication
