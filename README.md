@@ -1,6 +1,6 @@
-#BadReads
+# BadReads
 
-##Summary
+## Summary
 [BadReads](https://aa-bad-reads.herokuapp.com/) is a web application inspired by Amazon's [Goodreads](https://www.goodreads.com/).
 BadReads allows users to:
 * create an account
@@ -13,6 +13,6 @@ BadReads allows users to:
 * add/edit ratings on books
 * add/edit/delete reviews on books
 
-##Overall Structure
+## Overall Structure
 
 
